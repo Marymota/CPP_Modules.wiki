@@ -20,3 +20,15 @@ A virtual function is a member function in the base class define with the virtua
 [Define classes and create objects in C++](https://iditect.com/guide/cplusplus/cpp-class-define-object-create.html)   
 [new operator (c++)](https://docs.microsoft.com/en-us/cpp/cpp/new-operator-cpp?view=msvc-170)   
 [C++ OOP - Virtual Functions](https://www.kindsonthegenius.com/cplusplus/c-oop-virtual-functions/)   
+
+
+***
+
+## Ex01
+### Virtual Destructor
+
+Deleting a derived class object using a pointer of base class type that has a non-virtual destructor results in undefined behaviour. To correct this situation, the base class should be defined with a virtual destructor.
+Making base class destructor virtual guarantees that the object of derived class is destructed properly, i.e., both base class and derived class destructors are called.
+
+**Resources:**    
+[Virtual Destructor](geeksforgeeks.org/virtual-destructor/)
