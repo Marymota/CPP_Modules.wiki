@@ -1,0 +1,22 @@
+## Ex00
+
+### Instance
+
+In a computer system, any time a new context is created based on some model, it is said that the model has been instantiated. In practice, this instance usually has a data structure in common with other instances, but the values stored in the instances are separate.
+
+### Const classes
+
+Instantiated class objects can be made constant by using the 'const' keyword. All const variables must be initialized at time of creation. In the case of const class objects, initialization is done via class constructors. const Animal* meta = new Animal(); Once a const class object has been initialized via constructor, any attempt to modify the member variables of the object is disallowed. This includes both changing member variables directly (if they are public), or calling member functions that set the value of member variables.
+
+'New' keyword: Objects created on the stack have a name and don't need a pointer to be accessed. The objects created with the 'new' keyword are allocated on the heap, don't have a name, and need a pointer so that it can be referenced and to access its member variables and functions. When 'new' is used to allocate memory for a c++ class object, the object's constructor is called after the memory is allocated. The 'delete' operator must be used to deallocate the memory allocated by the 'new' operator. The 'delete[]' operator is used to delete an array allocated by the 'new' operator.
+
+### Virtual functions and polymorphism
+
+A virtual function is a member function in the base class define with the virtual keyword. It is expected to be overriden in derived classes. Without the virtual keyword, the call to the member function is set once by the compiler as the version defined by the Parent class. This is known as static resolution, static linkage or early binding. (The arrow operator (->) is used to access member functions through a pointer.) By declaring the member function of the Parent as virtual, the function will allways be overriden. This is even though the pointer of type Parent. But it holds the address of the Child. The virtual keyword tells the compiller that we don't want early binding for the given function. We'll use late binding or dynamic linkage.
+
+**Resources:**   
+[Instance - word definition](https://en.wikipedia.org/wiki/Instance_(computer_science))   
+[Const class objects and member functions](https://www.learncpp.com/cpp-tutorial/const-class-objects-and-member-functions/)   
+[Define classes and create objects in C++](https://iditect.com/guide/cplusplus/cpp-class-define-object-create.html)   
+[new operator (c++)](https://docs.microsoft.com/en-us/cpp/cpp/new-operator-cpp?view=msvc-170)   
+[C++ OOP - Virtual Functions](https://www.kindsonthegenius.com/cplusplus/c-oop-virtual-functions/)   
