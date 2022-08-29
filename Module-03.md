@@ -1,6 +1,8 @@
-Destruction of classes allignment A derived class needs to access methods and attributes of the base class. A base class doesn't need to access elements of the derived class. Because of this, the derived object is always destroyed first.
+### Destruction of classes alignment 
+A derived class needs to access methods and attributes of the base class. A base class doesn't need to access elements of the derived class. Because of this, the derived object is always destroyed first.
 
-THE DIAMOND PROBLEM When using virtual inheritance, we are guaranteed to get only a single instance of the common base class. The DiamondTrap class will have only a single instance of the ClapTrap class, shared by both the ScavTrap and FragTrap classes.
+### _THE DIAMOND PROBLEM_ 
+When using virtual inheritance, we are guaranteed to get only a single instance of the common base class. The DiamondTrap class will have only a single instance of the ClapTrap class, shared by both the ScavTrap and FragTrap classes.
 
 Resources:   
 [Solving the Diamond Problem with Virtual Inheritance](https://www.cprogramming.com/tutorial/virtual_inheritance.html)
