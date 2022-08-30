@@ -32,5 +32,23 @@ Making base class destructor virtual guarantees that the object of derived class
 
 In the WrongAnimal class where a virtual function and virtual destructor is not implemented, WrongCat makes the same noise as the base class when called by a WrongCat object, and also, the WrongCat destructor is never called. 
 
+### Difference between Shallow and Deep copy of a class
+
+A **shallow copy** works well when the classes do not contain any dynamically allocated memory.
+However, because shallow copies of a pointer just copy the address of the pointer, it does not allocate any memory or copy the contents being pointed to. When a destructor is called on the copy, and consequently, the destructor also deletes the dynamically allocated memory that both base object and copy object are pointing too. If this happens base object will be left pointing to an invalid block of memory. 
+
+A **Deep copy** will allocate memory for the copy and then copies the actual value, so that the copy lives in distinct memory from the source. This way, the copy and source are distinct and will not affect each other in any way. 
+
+**Shallow Copy:** Stores the references of objects to the original memory address
+Deep Copy: Deep copy stores copies of the object's value.
+**Shallow Copy:** Reflects changes made to the new/copied object in the original object.
+Deep Copy: Doesn't reflect changes made to the new/copied object in the original object.
+**Shallow Copy:** Stores the copy of the original object and points the references to the objects.
+Deep Copy: Stores the copy of the original object and recursively copies the objects as well.
+**Shallow Copy:** Faster
+Deep Copy: Slower
+
 **Resources:**    
-[Virtual Destructor](geeksforgeeks.org/virtual-destructor/)
+[Virtual Destructor](geeksforgeeks.org/virtual-destructor/)   
+[Difference between Shallow and Deep copy of a class](https://www.geeksforgeeks.org/difference-between-shallow-and-deep-copy-of-a-class/)    
+[14.16-Shallow vs. deep copying](https://www.learncpp.com/cpp-tutorial/shallow-vs-deep-copying/)    
