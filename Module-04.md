@@ -52,9 +52,6 @@ To create a Deep copy of an object Dog/Cat, the copy constructor will need to cr
 
 ``` _brain = new Brain(*copy._brain); ```
 
-Bad example:
-``` _brain = copy._brain; ```
-
 In the example above, both _brains, the original and the copy, would contain a pointer do the same "brain". If the original was to be changed the one in the copy also would be changed. Also, if the copy was deleted, the original would be stuck pointing to an invalid piece of memory.
 
 If we are copying the contents of one object to another that was already created, the copy assignment operator will be called instead. Here we already have a formed brain by the initial constructor that created the object, so we just need to copy the contents of one Brain to the copy Brain. Again, to avoid a shallow copy, instead of using: ``` _brain = other._Brain ``` we use: ``` *_brain = *other._brain ``` so that the contents will be replicated instead of just the pointer itself.
