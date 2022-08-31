@@ -64,5 +64,5 @@ If we are copying the contents of one object to another that was already created
 [Virtual Destructor](geeksforgeeks.org/virtual-destructor/)   
 [Difference between Shallow and Deep copy of a class](https://www.geeksforgeeks.org/difference-between-shallow-and-deep-copy-of-a-class/)    
 [14.16-Shallow vs. deep copying](https://www.learncpp.com/cpp-tutorial/shallow-vs-deep-copying/)   
-[C at work, copy constructors assignment operators and more](docs.microsoft.com/en-us/archive/msdn-magazine/2005/september/c-at-work-copy-constructors-assignment-operators-and-more)
+[C at work, copy constructors assignment operators and more](docs.microsoft.com/en-us/archive/msdn-magazine/2005/september/c-at-work-copy-constructors-assignment-operators-and-more)   
 [Copy constructors, assignment operators, and exception safe assignment](cplusplus.com/articles/y8hv0pDG/   )   
