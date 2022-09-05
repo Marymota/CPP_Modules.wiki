@@ -75,4 +75,6 @@ In ICharacter.hpp we add ```class AMateria;```.
 In the 
 This is called a *forward declaration*.
 
+**Resources:**    
+[Circular dependency | Forward Declaration | #pragma once | C++](https://hashnode.com/post/circular-dependency-or-forward-declaration-or-pragma-once-or-c-cjub2es61002iyks1nf65g7in)
   
