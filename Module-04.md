@@ -62,4 +62,17 @@ If we are copying the contents of one object to another that was already created
 [Difference between Shallow and Deep copy of a class](https://www.geeksforgeeks.org/difference-between-shallow-and-deep-copy-of-a-class/)    
 [14.16-Shallow vs. deep copying](https://www.learncpp.com/cpp-tutorial/shallow-vs-deep-copying/)   
 [C at work, copy constructors assignment operators and more](docs.microsoft.com/en-us/archive/msdn-magazine/2005/september/c-at-work-copy-constructors-assignment-operators-and-more)   
-[Copy constructors, assignment operators, and exception safe assignment](cplusplus.com/articles/y8hv0pDG/   )   
+[Copy constructors, assignment operators, and exception safe assignment](cplusplus.com/articles/y8hv0pDG/   ) 
+
+***
+
+## Ex03
+### Circular Dependency and Forward Declaration
+
+Circular dependency happens when one or more modules are related to each other either directly or indirectly. In the case of this exercise, AMateria has a method that is dependent on the ICharacter class ```virtual void use(ICharacter& target):```, while ICharacter has a method that it's dependent on the AMateria class ```virtual void equip(AMateria* m) const = 0```.
+When compiling there will be an error stating that  the necessary class has not been declared, even when including it. To solve this it is necessary to state that the class we are using exists by adding it to the header file:
+In ICharacter.hpp we add ```class AMateria;```. 
+In the 
+This is called a *forward declaration*.
+
+  
