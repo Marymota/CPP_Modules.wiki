@@ -3,6 +3,11 @@
 ### While loop in a C++ manner
 A while loop using std::cin can be implemented like this: ``` while(std::cin) ```
 
+Resource:    
+[Character Input in While Loop Using C++](https://www.delftstack.com/howto/cpp/while-loop-cin-cpp/)
+
+---
+
 ### Reading input | cin.clear | cin.ignore
 While reading input with ```cin``` errors may occur (i.e. passing a string value to an integer variable ``` cin >> i ```).   
 To protect from undefined behavior we can add the input request inside a if statement (i.e. ``` if(!(cin >> i)) ```).   
