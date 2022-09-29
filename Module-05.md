@@ -44,3 +44,15 @@ try {
 **Resources:**   
 [Exceptions](https://en.cppreference.com/w/cpp/language/exceptions)   
 [exception::what() in C++ with Examples](https://www.geeksforgeeks.org/exceptionwhat-in-c-with-examples/)
+
+***
+
+## Ex02
+
+### Virtual functions
+
+_Now, add the **execute(Bureaucrat const & executor) const** member function to the base form and implement a function to execute the form’s action of the concrete classes. You have to check that the form is signed and that the grade of the bureaucrat attempting to execute the form is high enough. Otherwise, throw an appropriate exception._
+
+At this point we already turned the _**Form**_ class into an abstract class by defining at least one pure virtual function `virtual ~Form() = 0`
+A pure virtual function must be one that will not be incorporated by a derived class because they are unusable by them.
+By turning Form into an abstract class we already guarantee that there will be no conflicts between functions with the same name in the inheritance scheme (i.e. ```execute(Bureaucrat const & executor) const```).
