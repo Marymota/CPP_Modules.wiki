@@ -56,3 +56,5 @@ _Now, add the **execute(Bureaucrat const & executor) const** member function to 
 At this point we already turned the _**Form**_ class into an abstract class by defining at least one pure virtual function `virtual ~Form() = 0`
 A pure virtual function must be one that will not be incorporated by a derived class because they are unusable by them.
 By turning Form into an abstract class we already guarantee that there will be no conflicts between functions with the same name in the inheritance scheme (i.e. ```execute(Bureaucrat const & executor) const```).
+
+To call the executor method of derived classes we turn the one in Form virtual and so we can't use it. The result is that any exceptions we want to verify need to be done in each of the classes. The alternative is to create a different function to do form executions, and to use or principal Form::execution() to check grades validity.
